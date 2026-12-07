@@ -71,11 +71,9 @@
       <artifactId>spring-boot-starter-test</artifactId>
       <scope>test</scope>
     </dependency>
-
     <dependency>
       <groupId>org.apache.xmlgraphics</groupId>
-      <artifactId>batik-all</artifactId>
-      <type>pom</type>
+      <artifactId>batik-transcoder</artifactId>
       <scope>test</scope>
     </dependency>
   </dependencies>
