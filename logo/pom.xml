@@ -76,6 +76,11 @@
       <artifactId>batik-transcoder</artifactId>
       <scope>test</scope>
     </dependency>
+    <dependency>
+      <groupId>org.apache.xmlgraphics</groupId>
+      <artifactId>batik-codec</artifactId>
+      <scope>test</scope>
+    </dependency>
   </dependencies>
 
   <build>
