@@ -1,5 +1,7 @@
 [appendix]
 == Release Notes
+Changes in 1.52.0::
+
 Changes in 1.51.0::
 * https://github.com/devonfw/solicitor/pull/369: Update to Spring Boot 4.2.0. Update of further dependencies.
 
