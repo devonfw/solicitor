@@ -38,19 +38,19 @@
   </issueManagement>
 
   <properties>
-    <spring.boot.version>3.5.8</spring.boot.version>
-    <drools.version>10.1.0</drools.version>
-    <poi.version>5.5.1</poi.version>
+    <spring.boot.version>4.2.0</spring.boot.version>
+    <drools.version>10.2.0</drools.version>
+    <poi.version>6.0.0</poi.version>
     <commons.csv.version>1.14.1</commons.csv.version>
     <commons.text.version>1.14.0</commons.text.version>
     <commons.cli.version>1.11.0</commons.cli.version>
-    <velocity.engine.version>2.4.1</velocity.engine.version>
+    <velocity.engine.version>2.5</velocity.engine.version>
     <velocity.tools.version>3.1</velocity.tools.version>
-    <maven.artifact.version>3.9.11</maven.artifact.version>
+    <maven.artifact.version>3.10.2</maven.artifact.version>
     <packageurl.version>1.5.0</packageurl.version>
-    <jwt.version>4.5.0</jwt.version>
-    <spdx.library.version>2.0.1</spdx.library.version>
-    <batik.version>1.14</batik.version>
+    <jwt.version>4.6.2</jwt.version>
+    <spdx.library.version>2.0.4</spdx.library.version>
+    <batik.version>1.20</batik.version>
   </properties>
 
   <dependencyManagement>
@@ -107,6 +107,11 @@
       <dependency>
         <groupId>org.drools</groupId>
         <artifactId>drools-xml-support</artifactId>
+        <version>${drools.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>org.drools</groupId>
+        <artifactId>drools-engine-classic</artifactId>
         <version>${drools.version}</version>
       </dependency>
 
@@ -174,9 +179,14 @@
       </dependency>
       <dependency>
         <groupId>org.apache.xmlgraphics</groupId>
-        <artifactId>batik-all</artifactId>
+        <artifactId>batik-transcoder</artifactId>
         <version>${batik.version}</version>
-        <type>pom</type>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.xmlgraphics</groupId>
+        <artifactId>batik-codec</artifactId>
+        <version>${batik.version}</version>
+        <scope>test</scope>
       </dependency>
 
     </dependencies>
